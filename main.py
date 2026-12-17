@@ -1,10 +1,10 @@
 """Iced matcha latte in grams: whisk, layer, sip."""
 from pathlib import Path
 
-ENTRY = """Iced Matcha Latte (1 glass)
-Sift 4 g ceremonial matcha into a bowl. Add 60 g water at 75°C and whisk in a fast W motion for 20 seconds, until glossy with fine foam and no lumps.
-Fill a glass with ice. Pour in 160 g cold milk and 12 g honey or sugar syrup; stir once. Slowly pour the matcha over the back of a spoon so it layers on top. Stir before drinking.
-Tip: keep the water at 75°C, never boiling, or the matcha turns bitter; the 4:60:160 ratio stays vivid, not milky."""
+ENTRY = """Iced Matcha Latte, in grams (1 tall glass)
+Sift 4 g ceremonial matcha. Whisk with 60 g water at 75°C in a fast W for 20 seconds until glossy, lump-free, with fine foam; stir in 12 g honey while warm so it fully dissolves.
+Fill the glass with 120 g ice, pour in 160 g cold milk, then float the matcha slowly over the back of a spoon for clean green-and-white layers.
+Tip: 75°C, never boiling — hotter water makes matcha bitter and dull; 4:60:160 keeps it vivid, sweet, and milky, not watery."""
 
 assert 1 <= len(ENTRY) <= 500
 
